@@ -10,7 +10,7 @@ The full walkthrough is in [How to Index Every Tokenized Asset on Robinhood Chai
 
 ## Requirements
 
-- Node.js 22 or newer (HyperIndex auto-loads handlers with `fs.promises.glob`)
+- Node.js 22.15 or newer (HyperIndex auto-loads handlers with `fs.promises.glob`)
 - Docker running
 - An Envio API token from https://envio.dev/app/api-tokens
 
@@ -21,9 +21,6 @@ pnpm install
 pnpm codegen
 ENVIO_API_TOKEN=<your-token> pnpm dev
 ```
-
-If the install stops with `ERR_PNPM_IGNORED_BUILDS` for esbuild, run
-`pnpm approve-builds esbuild`, then continue.
 
 A GraphQL playground opens on http://localhost:8080.
 
